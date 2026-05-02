@@ -1,0 +1,47 @@
+{
+  "name": "design-assistant-skill",
+  "version": "1.0.0",
+  "description": "AI驱动的专业设计辅助工具 - 设计建议、配色生成、布局优化、趋势分析",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "example:basic": "node examples/basic.js",
+    "example:advanced": "node examples/advanced.js"
+  },
+  "keywords": [
+    "design",
+    "ai",
+    "ui",
+    "ux",
+    "color-palette",
+    "layout",
+    "trend-analysis",
+    "design-system",
+    "design-assistant",
+    "设计辅助",
+    "配色方案",
+    "布局优化"
+  ],
+  "author": "Design Assistant Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wanglin1111111/design-assistant-skill.git"
+  },
+  "bugs": {
+    "url": "https://github.com/wanglin1111111/design-assistant-skill/issues"
+  },
+  "homepage": "https://github.com/wanglin1111111/design-assistant-skill#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "files": [
+    "src/",
+    "docs/",
+    "examples/",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {},
+  "devDependencies": {}
+}
