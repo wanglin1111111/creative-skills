@@ -1,0 +1,47 @@
+{
+  "name": "idea-generation-skill",
+  "version": "1.0.0",
+  "description": "激发创意的专业工具，帮助用户突破思维局限，产生新颖想法 - A powerful AI-driven tool for sparking innovative ideas",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "jest",
+    "test:coverage": "jest --coverage",
+    "lint": "eslint src/**/*.js",
+    "docs": "jsdoc -d docs src/**/*.js"
+  },
+  "keywords": [
+    "idea-generation",
+    "brainstorming",
+    "mind-map",
+    "creativity",
+    "innovation",
+    "ai",
+    "clacky-skill"
+  ],
+  "author": "Clacky AI",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/idea-generation-skill.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/idea-generation-skill/issues"
+  },
+  "homepage": "https://github.com/your-username/idea-generation-skill#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0",
+    "eslint": "^8.0.0",
+    "jsdoc": "^4.0.0"
+  },
+  "dependencies": {},
+  "files": [
+    "src/",
+    "docs/",
+    "LICENSE",
+    "README.md"
+  ]
+}
